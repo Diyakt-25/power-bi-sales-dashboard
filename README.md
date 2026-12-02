@@ -22,3 +22,8 @@ Dashboard Features
 Project Objective
 
 To analyze sales data and present business insights through interactive visualizations.
+
+
+## Dashboard Preview
+
+![Sales Dashboard](Screenshot%202026-12-02%20193500.png)
